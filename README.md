@@ -124,7 +124,7 @@ Aplicação web com Java, Spring Boot, Thymeleaf e MySQL para gerenciamento de e
 
 ![Eduardo GitHub stats](https://github-stats-extended.vercel.app/api?username=eduardofelipe0&show_icons=true&theme=dark&include_all_commits=true)
 
-![Linguagens mais utilizadas](https://github-readme-stats.vercel.app/api/top-langs/?username=eduardofelipe0&layout=compact&theme=github_dark&hide_border=true)
+![Linguagens mais utilizadas](https://github-stats-extended.vercel.app/api/top-langs/?username=eduardofelipe0&layout=compact&theme=dark&langs_count=8)
 
 ---
 
